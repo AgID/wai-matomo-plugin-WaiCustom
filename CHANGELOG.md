@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.0
+
+Updated Matomo version requirement (Matomo 5)
+Use \Piwik\DI instead of \DI in the diagnostics configuration
+
 ## 0.4.0
 
 Disable some diagnostics for performance reasons

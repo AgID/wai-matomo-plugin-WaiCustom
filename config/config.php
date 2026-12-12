@@ -2,7 +2,7 @@
 
 return [
     // disable some diagnostics for performance reasons
-    'diagnostics.disabled'  => \DI\add([
-        \DI\get('Piwik\Plugins\Diagnostics\Diagnostic\ReportInformational')
+    'diagnostics.disabled'  => \Piwik\DI::add([
+        \Piwik\DI::get('Piwik\Plugins\Diagnostics\Diagnostic\ReportInformational')
     ]),
 ];

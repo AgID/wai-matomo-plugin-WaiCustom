@@ -1,10 +1,10 @@
 {
     "name": "WaiCustom",
     "description": "Add some custom API and options for the WAI platform.",
-    "version": "0.4.0",
+    "version": "0.5.0",
     "theme": false,
     "require": {
-        "piwik": ">=3.13.0-stable,<5.0.0-b1"
+        "matomo": ">=5.0.0-stable,<6.0.0-b1"
     },
     "authors": [
         {
